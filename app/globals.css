@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-blue: #4361ee;
+  --brand-orange: #e07020;
+  --brand-dark: #2d2d45;
+  --brand-lavender: #eef0f8;
+  --brand-muted: #dde1f0;
+}
+
+html {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.dark {
+  --brand-lavender: #1a1a2e;
+  --brand-muted: #2a2a40;
+}
